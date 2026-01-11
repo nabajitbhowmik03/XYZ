@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+.image{
+    position: relative;
+    width: 120px;
+    height: 120px;
+    background-color: blue;
+    border-radius: 50%;
+    padding: 2px;
+
+}
+
+.image .pic{ 
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit:cover;
+    border: 3px solid white;
+    
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #dfdfdf;
+}
+
+.profile-card{
+    max-width: 320px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.profile-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 120px;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    background-color: #4070f4;
+}
+
+.profile-card .text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.text .name{
+    font-size: 22px;
+    font-weight:500;
+}
+
+.text .work{
+    font-size: 15px;
+    font-weight:400;
+}
+
+.profile-card .media-buttons{
+    margin-top: 10px;
+    display: flex;
+}
+
+.media-buttons .icon{
+    text-decoration: none;
+    border-radius: 20px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    height: 30px;
+    width: 30px;
+}
+
+.profile-card .buttons{
+    margin-top: 20px;
+}
+
+.buttons .button{
+    background-color: #4070f4;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    border: none;
+    padding: 6px 25px;
+    margin: 0px 8px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.buttons .button:hover{
+    background-color: #0f37a3;
+}
+
+.profile-card .analytics{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.analytics .data{
+    padding: 0px 10px;
+    border-right: 2px solid #e7e7e7;
+}
+
+.data:last-child{
+    border-right: none;
+}
